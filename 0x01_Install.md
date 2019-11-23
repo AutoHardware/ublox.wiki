@@ -4,5 +4,5 @@
 ```bash
 sudo su
 source /opt/ros/kinetic/setup.bash
-sudo catkin_make  -DCMAKE_INSTALL_PREFIX=/opt/ros/<your-distro> install --pkg ublox_gps
+catkin_make -DCMAKE_INSTALL_PREFIX=/opt/ros/<your-distro> install --pkg ublox ublox_gps ublox_msgs ublox_serialization
 ```
